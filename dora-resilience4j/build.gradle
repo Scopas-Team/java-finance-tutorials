@@ -1,0 +1,6 @@
+dependencies {
+    // resilience4j-all brings the circuit breaker, retry and the Decorators API
+    implementation "io.github.resilience4j:resilience4j-all:${resilience4jVersion}"
+    implementation 'org.slf4j:slf4j-api:2.0.17'
+    runtimeOnly 'org.slf4j:slf4j-simple:2.0.17'
+}

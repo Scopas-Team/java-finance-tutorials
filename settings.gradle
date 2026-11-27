@@ -1,3 +1,9 @@
+pluginManagement {
+    plugins {
+        id 'org.springframework.boot' version "${springBootVersion}"
+    }
+}
+
 rootProject.name = 'java-finance-tutorials'
 
 // One project per tutorial of the SCOPAS Dev corner (https://scopas.fr/dev/).
@@ -5,3 +11,5 @@ include 'money-bigdecimal'
 include 'rounding-errors'
 include 'strata-business-days'
 include 'virtual-threads'
+include 'dora-resilience4j'
+include 'spring-boot-payments'
