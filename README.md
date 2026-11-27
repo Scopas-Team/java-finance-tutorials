@@ -1,6 +1,6 @@
 # Java finance tutorials
 
-Runnable code for the Java tutorials of the [SCOPAS Dev Corner](https://scopas.fr/dev/) ([English](https://scopas.fr/en/dev/)): Java for banking and insurance IT, step by step.
+Runnable code for the Java tutorials of the [SCOPAS Dev corner](https://scopas.fr/dev/) ([English](https://scopas.fr/en/dev/)): Java for banking and insurance IT, step by step.
 
 | Project | Tutorial (FR) | Tutorial (EN) |
 |---|---|---|
