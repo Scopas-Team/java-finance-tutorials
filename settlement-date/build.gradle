@@ -1,0 +1,4 @@
+dependencies {
+    // Holiday calendars (TARGET, NYSE, London, Zurich...) and business-day arithmetic
+    implementation "com.opengamma.strata:strata-basics:${strataVersion}"
+}
