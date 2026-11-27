@@ -1,5 +1,7 @@
 # Java finance tutorials
 
+[![build](https://github.com/Scopas-Team/java-finance-tutorials/actions/workflows/build.yml/badge.svg)](https://github.com/Scopas-Team/java-finance-tutorials/actions/workflows/build.yml) [![Licence: Apache 2.0](https://img.shields.io/badge/licence-Apache_2.0-8E001C)](LICENSE) ![Java 25](https://img.shields.io/badge/Java-25-ED8B00?logo=openjdk&logoColor=white)
+
 Runnable code for the Java tutorials of the [SCOPAS Dev corner](https://scopas.fr/dev/) ([English](https://scopas.fr/en/dev/)): Java for banking and insurance IT, step by step.
 
 | Project | Tutorial (FR) | Tutorial (EN) |
@@ -10,10 +12,14 @@ Runnable code for the Java tutorials of the [SCOPAS Dev corner](https://scopas.f
 | [`virtual-threads`](virtual-threads) | [Threads virtuels](https://scopas.fr/dev/threads-virtuels-java/) | [Virtual threads](https://scopas.fr/en/dev/java-virtual-threads/) |
 | [`dora-resilience4j`](dora-resilience4j) | [DORA pour les développeurs Java](https://scopas.fr/dev/dora-developpeurs-java-resilience4j/) | [DORA for Java developers](https://scopas.fr/en/dev/dora-java-developers-resilience4j/) |
 | [`spring-boot-payments`](spring-boot-payments) | [API de virements avec Spring Boot](https://scopas.fr/dev/api-virements-spring-boot/) | [Payments API with Spring Boot](https://scopas.fr/en/dev/spring-boot-payment-api/) |
+| [`rag-langchain4j`](rag-langchain4j) | [RAG avec LangChain4j](https://scopas.fr/dev/rag-java-langchain4j/) | [RAG with LangChain4j](https://scopas.fr/en/dev/rag-java-langchain4j/) |
+| [`ffm-cpp`](ffm-cpp) | [Appeler du C++ avec l'API FFM](https://scopas.fr/dev/appeler-cpp-depuis-java-ffm/) | [Calling C++ with the FFM API](https://scopas.fr/en/dev/call-cpp-from-java-ffm/) |
 
-More tutorials are added as their code is ready.
+The [Java 8 to Java 25 migration](https://scopas.fr/en/dev/java-8-to-java-25-migration/) tutorial is a method (jdeps, OpenRewrite, golden-master tests) applied to your own code, so it has no project here.
 
 `spring-boot-payments` runs its API tests on an in-memory H2 database with a mocked Kafka; `TransferIdempotencyIT` repeats the key test on a real PostgreSQL with Testcontainers and is skipped when Docker is not available.
+
+Tests that need a tool you may not have are skipped, not failed: `ffm-cpp` needs the native library built from `ffm-cpp/cpp` ([how](ffm-cpp/README.md)); `rag-langchain4j` tests retrieval with the in-process embedding model and a fake chat model, and its `main` needs a local [Ollama](https://ollama.com/). The [GitHub Actions build](.github/workflows/build.yml) compiles the C++ library and has Docker, so it runs every test.
 
 The code is in English; the French tutorials use French names in their snippets.
 

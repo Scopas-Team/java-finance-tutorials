@@ -1,0 +1,13 @@
+dependencies {
+    implementation platform("dev.langchain4j:langchain4j-bom:${langchain4jVersion}")
+    implementation 'dev.langchain4j:langchain4j'
+    implementation 'dev.langchain4j:langchain4j-easy-rag'   // loading, splitting, default embeddings
+    implementation 'dev.langchain4j:langchain4j-ollama'     // model running on your own servers
+    runtimeOnly 'org.slf4j:slf4j-simple:2.0.17'
+}
+
+// ./gradlew :rag-langchain4j:run --args="Which documents are needed to open an account for a property company?"
+apply plugin: 'application'
+application {
+    mainClass = 'fr.scopas.tutorials.rag.ProceduresRag'
+}

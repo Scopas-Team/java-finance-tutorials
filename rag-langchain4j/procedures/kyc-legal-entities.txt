@@ -1,0 +1,14 @@
+Procedure KYC-03: Opening an account for a legal entity (sample document for the tutorial, fictional bank)
+
+Section 1. Scope
+This procedure applies to companies, associations and property companies (SCI) opening a current account.
+
+Section 2. Documents required for a property company (SCI)
+- Articles of association, signed and dated.
+- Extract from the trade and companies register (Kbis) less than three months old.
+- Identity document of the legal representative.
+- List of beneficial owners holding more than 25% of the capital or voting rights, with an identity document for each.
+- Proof of the registered office address.
+
+Section 3. Checks
+The account officer checks every beneficial owner against sanctions lists and politically exposed persons lists before the account is opened.

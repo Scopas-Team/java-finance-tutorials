@@ -1,0 +1,20 @@
+// The native library is built outside Gradle (see README.md), then found through -Dpricer.library.
+// Without it, the pricer tests are skipped and only the C standard library test runs.
+def nativeLib = file(System.getProperty('os.name').toLowerCase().contains('win') ? 'build/native/pricer.dll'
+        : System.getProperty('os.name').toLowerCase().contains('mac') ? 'build/native/libpricer.dylib'
+        : 'build/native/libpricer.so')
+
+tasks.withType(Test).configureEach {
+    jvmArgs '--enable-native-access=ALL-UNNAMED'
+    systemProperty 'pricer.library', nativeLib.absolutePath
+}
+
+tasks.withType(JavaExec).configureEach {
+    jvmArgs '--enable-native-access=ALL-UNNAMED'
+    systemProperty 'pricer.library', nativeLib.absolutePath
+}
+
+// FFM downcalls are "restricted methods": expected here, enabled at run time with --enable-native-access
+tasks.withType(JavaCompile).configureEach {
+    options.compilerArgs << '-Xlint:-restricted'
+}

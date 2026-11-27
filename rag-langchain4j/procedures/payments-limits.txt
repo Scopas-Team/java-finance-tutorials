@@ -1,0 +1,10 @@
+Procedure PAY-07: Transfer limits and approvals (sample document for the tutorial, fictional bank)
+
+Section 1. Daily limits
+Retail customers may send up to 15,000 euros per day by online transfer. Above this amount, the request goes to the branch.
+
+Section 2. Approvals
+Transfers above 100,000 euros for corporate customers require two approvals: the account officer and the head of the business centre.
+
+Section 3. Instant payments
+SEPA instant transfers follow the same limits. A verification of payee is shown to the customer before each transfer.
