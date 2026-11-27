@@ -1,0 +1,40 @@
+// Shared settings for every tutorial project. Versions are pinned in gradle.properties.
+subprojects {
+    apply plugin: 'java'
+
+    group = 'fr.scopas.tutorials'
+    version = '1.0.0'
+
+    java {
+        toolchain {
+            languageVersion = JavaLanguageVersion.of(25)
+        }
+    }
+
+    repositories {
+        mavenCentral()
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.compilerArgs << '-Xlint:all,-serial,-processing'
+    }
+
+    tasks.withType(Test).configureEach {
+        useJUnitPlatform()
+        testLogging {
+            events 'passed', 'skipped', 'failed'
+        }
+    }
+}
+
+// The Spring Boot project brings its own dependency management (JUnit 5, AssertJ...);
+// the others use the JUnit and AssertJ versions below.
+configure(subprojects.findAll { it.name != 'spring-boot-payments' }) {
+    dependencies {
+        testImplementation platform("org.junit:junit-bom:${junitVersion}")
+        testImplementation 'org.junit.jupiter:junit-jupiter'
+        testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+        testImplementation "org.assertj:assertj-core:${assertjVersion}"
+    }
+}

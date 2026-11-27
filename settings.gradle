@@ -1,0 +1,5 @@
+rootProject.name = 'java-finance-tutorials'
+
+// One project per tutorial of the SCOPAS Dev Corner (https://scopas.fr/dev/).
+include 'money-bigdecimal'
+include 'rounding-errors'

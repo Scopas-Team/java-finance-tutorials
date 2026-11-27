@@ -1,0 +1,4 @@
+dependencies {
+    // JSR 354 reference implementation (Money and Currency API)
+    implementation "org.javamoney:moneta:${monetaVersion}"
+}
