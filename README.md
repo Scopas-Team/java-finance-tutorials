@@ -6,6 +6,8 @@ Runnable code for the Java tutorials of the [SCOPAS Dev corner](https://scopas.f
 |---|---|---|
 | [`money-bigdecimal`](money-bigdecimal) | [Manipuler de l'argent en Java](https://scopas.fr/dev/java-argent-bigdecimal/) | [Handling money in Java](https://scopas.fr/en/dev/java-money-bigdecimal/) |
 | [`rounding-errors`](rounding-errors) | [Erreurs d'arrondi et virgule flottante](https://scopas.fr/dev/erreurs-arrondi-virgule-flottante/) | [Rounding errors and floating point](https://scopas.fr/en/dev/rounding-errors-floating-point/) |
+| [`strata-business-days`](strata-business-days) | [Jours ouvrés et conventions avec Strata](https://scopas.fr/dev/jours-ouvres-conventions-strata/) | [Business days and day counts with Strata](https://scopas.fr/en/dev/business-days-day-counts-strata/) |
+| [`virtual-threads`](virtual-threads) | [Threads virtuels](https://scopas.fr/dev/threads-virtuels-java/) | [Virtual threads](https://scopas.fr/en/dev/java-virtual-threads/) |
 
 More tutorials are added as their code is ready.
 
@@ -23,6 +25,6 @@ Requirements: JDK 25. Gradle is provided by the wrapper.
 
 ## Licence
 
-Code: [Apache License 2.0](LICENSE), Copyright 2026 SCOPAS. The tutorial texts on scopas.fr are © SCOPAS, all rights reserved.
+**Free to use**, including in commercial and closed-source software: copy it, change it, ship it. The code is under the [Apache License 2.0](LICENSE) (Copyright 2026 SCOPAS); just keep the licence and NOTICE files when you redistribute it. The tutorial texts on scopas.fr are © SCOPAS, all rights reserved.
 
 SCOPAS is an IT services and consulting firm specialising in banking and insurance, in Paris: [scopas.fr](https://scopas.fr/).

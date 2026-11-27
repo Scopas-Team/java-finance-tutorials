@@ -1,0 +1,3 @@
+dependencies {
+    implementation "com.opengamma.strata:strata-basics:${strataVersion}"
+}
