@@ -15,7 +15,7 @@ Runnable code for the Java tutorials of the [SCOPAS Dev corner](https://scopas.f
 | [`rag-langchain4j`](rag-langchain4j) | [RAG avec LangChain4j](https://scopas.fr/dev/rag-java-langchain4j/) | [RAG with LangChain4j](https://scopas.fr/en/dev/rag-java-langchain4j/) |
 | [`ffm-cpp`](ffm-cpp) | [Appeler du C++ avec l'API FFM](https://scopas.fr/dev/appeler-cpp-depuis-java-ffm/) | [Calling C++ with the FFM API](https://scopas.fr/en/dev/call-cpp-from-java-ffm/) |
 
-The [free online tools](https://scopas.fr/outils/) ([English](https://scopas.fr/en/tools/)) run in the browser; these projects do the same calculations in Java:
+The [free online tools](https://scopas.fr/outils/) ([English](https://scopas.fr/en/tools/)) run in the browser; these projects do the same calculations in Java (the main checks only for `einvoice-en16931`):
 
 | Project | Online tool (FR) | Online tool (EN) |
 |---|---|---|
@@ -24,6 +24,7 @@ The [free online tools](https://scopas.fr/outils/) ([English](https://scopas.fr/
 | [`loan-schedule`](loan-schedule) | [Tableau d'amortissement](https://scopas.fr/dev/outil-tableau-amortissement/) | [Loan schedule](https://scopas.fr/en/dev/loan-schedule-calculator/) |
 | [`iso20022-pain001`](iso20022-pain001) | [Lecteur ISO 20022](https://scopas.fr/dev/outil-iso-20022/) | [ISO 20022 viewer](https://scopas.fr/en/dev/iso-20022-viewer/) |
 | [`cron-quartz`](cron-quartz) | [Expressions cron et Quartz](https://scopas.fr/dev/outil-cron-quartz/) | [Cron and Quartz explainer](https://scopas.fr/en/dev/cron-quartz-explainer/) |
+| [`einvoice-en16931`](einvoice-en16931) | [Facture électronique](https://scopas.fr/dev/outil-facture-electronique/) | [French e-invoicing](https://scopas.fr/en/dev/e-invoice-checker/) |
 | [`strata-business-days`](strata-business-days) | [Bases de calcul](https://scopas.fr/dev/outil-base-de-calcul/) | [Day-count calculator](https://scopas.fr/en/dev/day-count-calculator/) |
 
 The [Java 8 to Java 25 migration](https://scopas.fr/en/dev/java-8-to-java-25-migration/) tutorial is a method (jdeps, OpenRewrite, golden-master tests) applied to your own code, so it has no project here.
