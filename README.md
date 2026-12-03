@@ -19,13 +19,13 @@ The [free online tools](https://scopas.fr/outils/) ([English](https://scopas.fr/
 
 | Project | Online tool (FR) | Online tool (EN) |
 |---|---|---|
-| [`iban-check`](iban-check) | [Vérifier un IBAN](https://scopas.fr/dev/outil-iban/) | [IBAN checker](https://scopas.fr/en/dev/iban-checker/) |
-| [`settlement-date`](settlement-date) | [Date de valeur depuis un ISIN](https://scopas.fr/dev/outil-date-de-valeur/) | [Settlement date from an ISIN](https://scopas.fr/en/dev/settlement-date-calculator/) |
-| [`loan-schedule`](loan-schedule) | [Tableau d'amortissement](https://scopas.fr/dev/outil-tableau-amortissement/) | [Loan schedule](https://scopas.fr/en/dev/loan-schedule-calculator/) |
-| [`iso20022-pain001`](iso20022-pain001) | [Lecteur ISO 20022](https://scopas.fr/dev/outil-iso-20022/) | [ISO 20022 viewer](https://scopas.fr/en/dev/iso-20022-viewer/) |
-| [`cron-quartz`](cron-quartz) | [Expressions cron et Quartz](https://scopas.fr/dev/outil-cron-quartz/) | [Cron and Quartz explainer](https://scopas.fr/en/dev/cron-quartz-explainer/) |
-| [`einvoice-en16931`](einvoice-en16931) | [Facture électronique](https://scopas.fr/dev/outil-facture-electronique/) | [French e-invoicing](https://scopas.fr/en/dev/e-invoice-checker/) |
-| [`strata-business-days`](strata-business-days) | [Bases de calcul](https://scopas.fr/dev/outil-base-de-calcul/) | [Day-count calculator](https://scopas.fr/en/dev/day-count-calculator/) |
+| [`iban-check`](iban-check) | [Vérifier un IBAN](https://scopas.fr/outils/iban/) | [IBAN checker](https://scopas.fr/en/tools/iban-checker/) |
+| [`settlement-date`](settlement-date) | [Date de valeur depuis un ISIN](https://scopas.fr/outils/date-de-valeur/) | [Settlement date from an ISIN](https://scopas.fr/en/tools/settlement-date-calculator/) |
+| [`loan-schedule`](loan-schedule) | [Tableau d'amortissement](https://scopas.fr/outils/tableau-amortissement/) | [Loan schedule](https://scopas.fr/en/tools/loan-schedule-calculator/) |
+| [`iso20022-pain001`](iso20022-pain001) | [Lecteur ISO 20022](https://scopas.fr/outils/iso-20022/) | [ISO 20022 viewer](https://scopas.fr/en/tools/iso-20022-viewer/) |
+| [`cron-quartz`](cron-quartz) | [Expressions cron et Quartz](https://scopas.fr/outils/cron-quartz/) | [Cron and Quartz explainer](https://scopas.fr/en/tools/cron-quartz-explainer/) |
+| [`einvoice-en16931`](einvoice-en16931) | [Facture électronique](https://scopas.fr/outils/facture-electronique/) | [French e-invoicing](https://scopas.fr/en/tools/e-invoice-checker/) |
+| [`strata-business-days`](strata-business-days) | [Bases de calcul](https://scopas.fr/outils/base-de-calcul/) | [Day-count calculator](https://scopas.fr/en/tools/day-count-calculator/) |
 
 The [Java 8 to Java 25 migration](https://scopas.fr/en/dev/java-8-to-java-25-migration/) tutorial is a method (jdeps, OpenRewrite, golden-master tests) applied to your own code, so it has no project here.
 
