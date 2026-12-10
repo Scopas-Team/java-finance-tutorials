@@ -27,6 +27,11 @@ The [free online tools](https://scopas.fr/outils/) ([English](https://scopas.fr/
 | [`cron-quartz`](cron-quartz) | [Expressions cron et Quartz](https://scopas.fr/outils/cron-quartz/) | [Cron and Quartz explainer](https://scopas.fr/en/tools/cron-quartz-explainer/) |
 | [`einvoice-en16931`](einvoice-en16931) | [Facture électronique](https://scopas.fr/outils/facture-electronique/) | [French e-invoicing](https://scopas.fr/en/tools/e-invoice-checker/) |
 | [`strata-business-days`](strata-business-days) | [Bases de calcul](https://scopas.fr/outils/base-de-calcul/) | [Day-count calculator](https://scopas.fr/en/tools/day-count-calculator/) |
+| [`lei-check`](lei-check) | [Vérifier un LEI](https://scopas.fr/outils/verifier-lei/) | [LEI checker](https://scopas.fr/en/tools/lei-checker/) |
+| [`securities-identifiers`](securities-identifiers) | [ISIN, CUSIP, SEDOL](https://scopas.fr/outils/isin-cusip-sedol/) | [ISIN, CUSIP and SEDOL checker](https://scopas.fr/en/tools/isin-cusip-sedol-checker/) |
+| [`estr-compounding`](estr-compounding) | [€STR composé](https://scopas.fr/outils/estr-compose/) | [Compounded €STR](https://scopas.fr/en/tools/compounded-estr-calculator/) |
+| [`dora-incident`](dora-incident) | [Incident majeur DORA](https://scopas.fr/outils/incident-majeur-dora/) | [DORA major incident classifier](https://scopas.fr/en/tools/dora-major-incident-classifier/) |
+| [`irr-xirr`](irr-xirr) | [Calcul du TRI](https://scopas.fr/outils/calcul-tri/) | [IRR and XIRR calculator](https://scopas.fr/en/tools/xirr-calculator/) |
 
 The [Java 8 to Java 25 migration](https://scopas.fr/en/dev/java-8-to-java-25-migration/) tutorial is a method (jdeps, OpenRewrite, golden-master tests) applied to your own code, so it has no project here.
 
@@ -50,4 +55,4 @@ Requirements: JDK 25. Gradle is provided by the wrapper.
 
 **Free to use**, including in commercial and closed-source software: copy it, change it, ship it. The code is under the [Apache License 2.0](LICENSE) (Copyright 2026 SCOPAS); just keep the licence and NOTICE files when you redistribute it. The tutorial texts on scopas.fr are © SCOPAS, all rights reserved.
 
-SCOPAS is an IT services and consulting firm specialising in banking and insurance, in Paris: [scopas.fr](https://scopas.fr/).
+SCOPAS is an IT services and consulting firm specialising in banking and insurance, in Paris: [scopas.fr](https://scopas.fr/). Its regulatory guides explain the rules behind this code: [EMIR Refit](https://scopas.fr/en/expertise/emir-refit/), [MiFIR transaction reporting](https://scopas.fr/en/expertise/mifir-transaction-reporting/), [Solvency II](https://scopas.fr/en/expertise/solvency-ii/), [DORA vs NIS2](https://scopas.fr/en/expertise/dora-vs-nis2/) and [post-quantum cryptography](https://scopas.fr/en/expertise/post-quantum-cryptography/).
