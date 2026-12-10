@@ -1,1 +1,5 @@
-// No dependency: the JDK is enough
+// The plain-JDK version needs nothing; the Strata version (StrataIrr) uses OpenGamma Strata's day counts and root finder.
+dependencies {
+    implementation "com.opengamma.strata:strata-math:${strataVersion}"
+    implementation "com.opengamma.strata:strata-basics:${strataVersion}"
+}

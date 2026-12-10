@@ -1,1 +1,4 @@
-// No dependency: the JDK is enough
+// The plain-JDK version needs nothing; the Strata version (StrataCompoundedEstr) uses OpenGamma Strata.
+dependencies {
+    implementation "com.opengamma.strata:strata-pricer:${strataVersion}"
+}
