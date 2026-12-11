@@ -1,0 +1,9 @@
+// No dependency: the certificates are read with a small DER reader, so algorithms the JDK
+// doesn't know (SLH-DSA, LMS, composite keys) are still reported.
+plugins {
+    id 'application'
+}
+
+application {
+    mainClass = 'fr.scopas.tutorials.pqccert.Main'
+}

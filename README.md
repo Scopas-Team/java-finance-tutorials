@@ -33,6 +33,7 @@ The [free online tools](https://scopas.fr/outils/) ([English](https://scopas.fr/
 | [`dora-incident`](dora-incident) | [Incident majeur DORA](https://scopas.fr/outils/incident-majeur-dora/) | [DORA major incident classifier](https://scopas.fr/en/tools/dora-major-incident-classifier/) |
 | [`irr-xirr`](irr-xirr) | [Calcul du TRI](https://scopas.fr/outils/calcul-tri/) | [IRR and XIRR calculator](https://scopas.fr/en/tools/xirr-calculator/) |
 | [`dora-register`](dora-register) | [Registre d'informations DORA](https://scopas.fr/outils/registre-information-dora/) | [DORA register of information checker](https://scopas.fr/en/tools/dora-register-of-information-checker/) |
+| [`pqc-cert-audit`](pqc-cert-audit) | [Certificats et post-quantique](https://scopas.fr/outils/certificats-post-quantique/) | [Post-quantum certificate checker](https://scopas.fr/en/tools/post-quantum-certificate-checker/) |
 
 The [Java 8 to Java 25 migration](https://scopas.fr/en/dev/java-8-to-java-25-migration/) tutorial is a method (jdeps, OpenRewrite, golden-master tests) applied to your own code, so it has no project here.
 
