@@ -1,0 +1,8 @@
+// No dependency: the JDK is enough (java.util.zip, a small CSV reader, the rule specification as a resource)
+plugins {
+    id 'application'
+}
+
+application {
+    mainClass = 'fr.scopas.tutorials.doraregister.Main'
+}

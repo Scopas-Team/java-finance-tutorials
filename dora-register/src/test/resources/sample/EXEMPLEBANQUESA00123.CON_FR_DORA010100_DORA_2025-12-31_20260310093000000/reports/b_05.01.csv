@@ -1,0 +1,5 @@
+c0010,c0020,c0030,c0040,c0050,c0060,c0070,c0080,c0090,c0100,c0110,c0120
+EXEMPLECLOUDEU000479,eba_qCO:qx2000,,,Exemple Cloud Europe SARL,Exemple Cloud Europe SARL,eba_CT:x212,eba_GA:LU,eba_CU:EUR,1200000,,
+EXEMPLELOGICIEL00563,eba_qCO:qx2000,,,Exemple Logiciels SAS,Exemple Logiciels SAS,eba_CT:x212,eba_GA:FR,eba_CU:EUR,350000,,
+EXEMPLEHEBERGEUR0658,eba_qCO:qx2000,,,Exemple Hébergement GmbH,Exemple Hebergement GmbH,eba_CT:x212,eba_GA:DE,,,EXEMPLECLOUDEU000479,eba_qCO:qx2000
+EXEMPLESERVICES00357,eba_qCO:qx2000,,,Exemple Services Informatiques SAS,Exemple Services Informatiques SAS,eba_CT:x212,eba_GA:FR,eba_CU:EUR,2000000,,
