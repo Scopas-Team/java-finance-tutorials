@@ -10,7 +10,7 @@ import java.util.List;
  * Amortisation schedule of a fixed-rate loan with constant monthly payments (French "prêt immobilier"),
  * with borrower insurance on the initial capital. Amounts are BigDecimal, rounded to the cent;
  * the last payment absorbs the rounding so the balance ends at exactly zero.
- * Same method as the free tool on https://scopas.fr/dev/outil-tableau-amortissement/.
+ * Same method as the free tool on https://scopas.fr/outils/tableau-amortissement/.
  */
 public final class LoanSchedule {
 

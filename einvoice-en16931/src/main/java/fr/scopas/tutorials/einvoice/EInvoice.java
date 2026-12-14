@@ -20,7 +20,7 @@ import org.xml.sax.SAXException;
  * Reads an electronic invoice, in UBL (Invoice, CreditNote) or CII (the XML inside a Factur-X PDF), and checks
  * the main EN 16931 rules on required data, totals and VAT, plus the SIREN check digit. It is neither an XSD nor
  * a full Schematron validation: an invoice without errors here can still be rejected.
- * A smaller set of the checks made by the free tool on https://scopas.fr/dev/outil-facture-electronique/.
+ * A smaller set of the checks made by the free tool on https://scopas.fr/outils/facture-electronique/.
  */
 public final class EInvoice {
 

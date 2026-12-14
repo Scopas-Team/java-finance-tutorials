@@ -4,7 +4,7 @@ import java.util.Map;
 
 /**
  * IBAN validation (ISO 13616): country length, then the mod-97 check of ISO 7064.
- * Same rules as the free IBAN checker on https://scopas.fr/dev/outil-iban/.
+ * Same rules as the free IBAN checker on https://scopas.fr/outils/iban/.
  */
 public final class Iban {
 

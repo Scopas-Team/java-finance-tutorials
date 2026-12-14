@@ -12,7 +12,7 @@ import org.quartz.CronExpression;
 /**
  * Unix cron (5 fields, Sunday = 0) and Quartz cron (6 or 7 fields, seconds first, Sunday = 1, "?" required
  * in day-of-month or day-of-week): converting between them, and listing the next runs with Quartz itself.
- * Same rules as the free explainer on https://scopas.fr/dev/outil-cron-quartz/.
+ * Same rules as the free explainer on https://scopas.fr/outils/cron-quartz/.
  */
 public final class Cron {
 

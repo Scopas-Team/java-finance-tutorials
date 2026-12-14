@@ -18,7 +18,7 @@ import org.xml.sax.SAXException;
 /**
  * Reads a pain.001 credit transfer file (any version) and checks what banks reject most often:
  * the number of transactions (NbOfTxs) and the control sum (CtrlSum), in the group header and in each
- * payment information block. Same checks as the free viewer on https://scopas.fr/dev/outil-iso-20022/.
+ * payment information block. Same checks as the free viewer on https://scopas.fr/outils/iso-20022/.
  */
 public final class Pain001 {
 

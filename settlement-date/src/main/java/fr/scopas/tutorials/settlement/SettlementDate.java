@@ -10,7 +10,7 @@ import java.util.Set;
 /**
  * Settlement date of a securities trade from its ISIN: the ISIN prefix gives the market,
  * the market gives the settlement cycle (T+1, T+2) and the holiday calendar.
- * Same rules as the free tool on https://scopas.fr/dev/outil-date-de-valeur/.
+ * Same rules as the free tool on https://scopas.fr/outils/date-de-valeur/.
  */
 public final class SettlementDate {
 
