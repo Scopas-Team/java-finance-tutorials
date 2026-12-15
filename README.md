@@ -36,6 +36,7 @@ The [free online tools](https://scopas.fr/outils/) ([English](https://scopas.fr/
 | [`pqc-cert-audit`](pqc-cert-audit) | [Certificats et post-quantique](https://scopas.fr/outils/certificats-post-quantique/) | [Post-quantum certificate checker](https://scopas.fr/en/tools/post-quantum-certificate-checker/) |
 | [`emir-uti`](emir-uti) | [Vérifier un UTI EMIR](https://scopas.fr/outils/uti-emir/) | [EMIR UTI checker](https://scopas.fr/en/tools/emir-uti-checker/) |
 | [`fix-decoder`](fix-decoder) | [Décodeur FIX](https://scopas.fr/outils/decodeur-fix/) | [FIX message decoder](https://scopas.fr/en/tools/fix-message-decoder/) |
+| [`emir-refit`](emir-refit) | [Valider une déclaration EMIR Refit](https://scopas.fr/outils/validateur-emir-refit/) | [EMIR Refit report validator](https://scopas.fr/en/tools/emir-refit-validator/) |
 
 The [Java 8 to Java 25 migration](https://scopas.fr/en/dev/java-8-to-java-25-migration/) tutorial is a method (jdeps, OpenRewrite, golden-master tests) applied to your own code, so it has no project here.
 
@@ -59,3 +60,4 @@ Requirements: JDK 25. Gradle is provided by the wrapper.
 
 **Free to use**, including in commercial and closed-source software: copy it, change it, ship it. The code is under the [Apache License 2.0](LICENSE) (Copyright 2026 SCOPAS); just keep the licence and NOTICE files when you redistribute it. The tutorial texts on scopas.fr are © SCOPAS, all rights reserved.
 
+SCOPAS is an IT services and consulting firm specialising in banking and insurance, in Paris: [scopas.fr](https://scopas.fr/). Its regulatory guides explain the rules behind this code: [EMIR Refit](https://scopas.fr/en/expertise/emir-refit/), [MiFIR transaction reporting](https://scopas.fr/en/expertise/mifir-transaction-reporting/), [Solvency II](https://scopas.fr/en/expertise/solvency-ii/), [DORA vs NIS2](https://scopas.fr/en/expertise/dora-vs-nis2/) and [post-quantum cryptography](https://scopas.fr/en/expertise/post-quantum-cryptography/).
