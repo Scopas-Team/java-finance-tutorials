@@ -15,6 +15,7 @@ Runnable code for the Java tutorials of the [SCOPAS Dev corner](https://scopas.f
 | [`rag-langchain4j`](rag-langchain4j) | [RAG avec LangChain4j](https://scopas.fr/dev/rag-java-langchain4j/) | [RAG with LangChain4j](https://scopas.fr/en/dev/rag-java-langchain4j/) |
 | [`ffm-cpp`](ffm-cpp) | [Appeler du C++ avec l'API FFM](https://scopas.fr/dev/appeler-cpp-depuis-java-ffm/) | [Calling C++ with the FFM API](https://scopas.fr/en/dev/call-cpp-from-java-ffm/) |
 | [`pqc-java`](pqc-java) | [Cryptographie post-quantique en Java](https://scopas.fr/dev/cryptographie-post-quantique-java/) | [Post-quantum cryptography in Java](https://scopas.fr/en/dev/post-quantum-cryptography-java/) |
+| [`fix-decoder`](fix-decoder) | [Déboguer un log FIX](https://scopas.fr/dev/deboguer-log-fix/) | [Debugging FIX logs](https://scopas.fr/en/dev/debugging-fix-logs/) |
 
 The [free online tools](https://scopas.fr/outils/) ([English](https://scopas.fr/en/tools/)) run in the browser; these projects do the same calculations in Java (the main checks only for `einvoice-en16931`):
 
